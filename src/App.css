@@ -1,0 +1,377 @@
+/* ===== CSS CORRIGÉ POUR MOBILE SCROLL ===== */
+
+/* REMPLACEZ cette règle problématique */
+body, html {
+  /* height: 100%; ❌ SUPPRIMEZ CETTE LIGNE */
+  margin: 0;
+  padding: 0; /* Ajoutez padding: 0 */
+  background: #7F7FD5;
+  background: -webkit-linear-gradient(to right, #91EAE4, #86A8E7, #7F7FD5);
+  background: linear-gradient(to right, #91EAE4, #86A8E7, #7F7FD5);
+  
+  /* AJOUTEZ ces règles pour mobile */
+  min-height: 100vh;
+  min-height: -webkit-fill-available;
+  overflow-x: hidden;
+}
+
+/* AJOUTEZ cette règle pour HTML */
+html {
+  height: -webkit-fill-available;
+}
+
+/* En dernier recours, ajoutez ça dans votre CSS */
+@media (max-width: 768px) {
+  * {
+    overflow: visible !important;
+    -webkit-overflow-scrolling: touch !important;
+  }
+  
+  body {
+    overflow: auto !important;
+    height: auto !important;
+  }
+}
+/* AJOUTEZ cette règle pour le root de React */
+#root {
+  min-height: 100vh;
+  min-height: -webkit-fill-available;
+}
+
+.chat {
+  margin-top: auto;
+  margin-bottom: auto;
+}
+
+.card {
+  height: 500px;
+  border-radius: 15px !important;
+  background-color: rgba(0, 0, 0, 0.4) !important;
+}
+
+.contacts_body {
+  padding: 0.75rem 0 !important;
+  overflow-y: auto;
+  white-space: nowrap;
+  /* AJOUTEZ pour mobile */
+  -webkit-overflow-scrolling: touch;
+}
+
+.msg_card_body {
+  overflow-y: auto;
+  /* AJOUTEZ pour mobile */
+  -webkit-overflow-scrolling: touch;
+}
+
+.card-header {
+  border-radius: 15px 15px 0 0 !important;
+  border-bottom: 0 !important;
+}
+
+.card-footer {
+  border-radius: 0 0 15px 15px !important;
+  border-top: 0 !important;
+}
+
+.search {
+  border-radius: 15px 0 0 15px !important;
+  background-color: rgba(0, 0, 0, 0.3) !important;
+  border: 0 !important;
+  color: white !important;
+}
+
+.search:focus {
+  box-shadow: none !important;
+  outline: 0px !important;
+}
+
+.type_msg {
+  background-color: rgba(0, 0, 0, 0.3) !important;
+  border: 0 !important;
+  color: white !important;
+  height: 60px !important;
+  overflow-y: auto;
+  /* AJOUTEZ pour mobile */
+  -webkit-overflow-scrolling: touch;
+}
+
+.type_msg:focus {
+  box-shadow: none !important;
+  outline: 0px !important;
+}
+
+.attach_btn, .search_btn, .send_btn {
+  border-radius: 15px !important;
+  background-color: rgba(0, 0, 0, 0.3) !important;
+  border: 0 !important;
+  color: white !important;
+  cursor: pointer;
+}
+
+.contacts {
+  list-style: none;
+  padding: 0;
+}
+
+.contacts li {
+  width: 100% !important;
+  padding: 5px 10px;
+  margin-bottom: 15px !important;
+}
+
+.active {
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+.user_img {
+  height: 70px;
+  width: 70px;
+  border: 1.5px solid #f5f6fa;
+}
+
+.user_img_msg {
+  height: 40px;
+  width: 40px;
+  border: 1.5px solid #f5f6fa;
+}
+
+.img_cont {
+  position: relative;
+  height: 70px;
+  width: 70px;
+}
+
+.img_cont_msg {
+  height: 40px;
+  width: 40px;
+}
+
+.online_icon {
+  position: absolute;
+  height: 15px;
+  width: 15px;
+  background-color: #4cd137;
+  border-radius: 50%;
+  bottom: 0.2em;
+  right: 0.4em;
+  border: 1.5px solid white;
+}
+
+.offline {
+  background-color: #c23616 !important;
+}
+
+.user_info {
+  margin-top: auto;
+  margin-bottom: auto;
+  margin-left: 15px;
+}
+
+.user_info span {
+  font-size: 20px;
+  color: white;
+}
+
+.user_info p {
+  font-size: 10px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.video_cam {
+  margin-left: 50px;
+  margin-top: 5px;
+}
+
+.video_cam span {
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+  margin-right: 20px;
+}
+
+.msg_cotainer {
+  margin-top: auto;
+  margin-bottom: auto;
+  margin-left: 10px;
+  border-radius: 25px;
+  background-color: #82ccdd;
+  padding: 10px;
+  position: relative;
+}
+
+.msg_cotainer_send {
+  margin-top: auto;
+  margin-bottom: auto;
+  margin-right: 10px;
+  border-radius: 25px;
+  background-color: #78e08f;
+  padding: 10px;
+  position: relative;
+}
+
+.msg_time {
+  position: absolute;
+  left: 0;
+  bottom: -15px;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 10px;
+}
+
+.msg_time_send {
+  position: absolute;
+  right: 0;
+  bottom: -15px;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 10px;
+}
+
+.msg_head {
+  position: relative;
+}
+
+#action_menu_btn {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  color: white;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.action_menu {
+  z-index: 1;
+  position: absolute;
+  padding: 15px 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  border-radius: 15px;
+  top: 30px;
+  right: 15px;
+  display: none;
+}
+
+.action_menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.action_menu ul li {
+  width: 100%;
+  padding: 10px 15px;
+  margin-bottom: 5px;
+}
+
+.action_menu ul li i {
+  padding-right: 10px;
+}
+
+.action_menu ul li:hover {
+  cursor: pointer;
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+/* ===== AJOUTEZ CES NOUVELLES RÈGLES POUR MOBILE ===== */
+
+/* Fix pour le viewport mobile */
+@supports (-webkit-touch-callout: none) {
+  body {
+    min-height: -webkit-fill-available;
+  }
+}
+
+/* Règles spécifiques pour mobile */
+@media (max-width: 768px) {
+  /* Reset du scroll problématique */
+  body, html {
+    overflow: auto !important;
+    height: auto !important;
+  }
+  
+  #root {
+    height: auto !important;
+    min-height: 100vh;
+    min-height: -webkit-fill-available;
+  }
+  
+  /* Forcer le scroll touch sur tous les containers */
+  * {
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  /* Classes utilitaires pour votre composant Messages */
+  .mobile-conversations-container {
+    height: calc(100vh - 120px) !important;
+    height: calc(var(--vh, 1vh) * 100 - 120px) !important;
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+  }
+  
+  .mobile-messages-container {
+    height: calc(100vh - 160px) !important;
+    height: calc(var(--vh, 1vh) * 100 - 160px) !important;
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+  }
+  
+  /* Fix pour les containers flex */
+  .flex-1 {
+    flex: 1 1 0% !important;
+    min-height: 0 !important;
+  }
+  
+  /* Empêcher les conflits de hauteur */
+  .fixed {
+    position: relative !important;
+  }
+  
+  /* S'assurer que les containers de scroll fonctionnent */
+  .overflow-auto {
+    overflow: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+  }
+  
+  .overflow-y-auto {
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .contacts_card {
+    margin-bottom: 15px !important;
+  }
+  
+  /* Force le scroll même sur très petits écrans */
+  body {
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+  }
+}
+
+/* Variable CSS pour hauteur dynamique */
+:root {
+  --vh: 1vh;
+}
+
+/* Classes d'aide pour le scroll mobile */
+.mobile-scroll {
+  overflow-y: auto !important;
+  -webkit-overflow-scrolling: touch !important;
+  overscroll-behavior: contain;
+}
+
+.mobile-scroll-container {
+  height: 100%;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  position: relative;
+}
+
+/* Fix spécifique pour iOS Safari */
+@media (max-width: 768px) and (-webkit-min-device-pixel-ratio: 1) {
+  .ios-scroll-fix {
+    transform: translateZ(0);
+    -webkit-transform: translateZ(0);
+  }
+}

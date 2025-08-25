@@ -1,0 +1,57 @@
+{
+  "common": {
+    "dashboard": "Tableau de bord",
+    "tasks": "Tâches",
+    "documents": "Documents",
+    "interventions": "Interventions",
+    "reports": "Rapports",
+    "technicians": "Techniciens",
+    "users": "Utilisateurs",
+    "settings": "Paramètres",
+    "profile": "Profil",
+    "logout": "Déconnexion",
+    "search": "Rechercher",
+    "cancel": "Annuler",
+    "save": "Enregistrer",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "add": "Ajouter",
+    "back": "Retour"
+  },
+  "auth": {
+    "login": "Connexion",
+    "email": "Email",
+    "password": "Mot de passe",
+    "remember_me": "Se souvenir de moi",
+    "forgot_password": "Mot de passe oublié ?",
+    "sign_in": "Se connecter",
+    "demo_accounts": "Comptes de démonstration"
+  },
+  "settings": {
+    "appearance": "Apparence",
+    "dark_mode": "Mode sombre",
+    "language": "Langue",
+    "notifications": "Notifications",
+    "email_notifications": "Notifications par email",
+    "push_notifications": "Notifications push",
+    "security": "Sécurité",
+    "sessions": "Sessions",
+    "manage_sessions": "Gérer les sessions"
+  },
+  "dashboard": {
+    "welcome": "Bienvenue, {{name}}",
+    "overview": "Voici un aperçu des tâches et activités de votre {{context}}",
+    "totalTechnicians": "Techniciens",
+    "totalTasks": "Tâches",
+    "totalDocuments": "Documents",
+    "tasksDueSoon": "Tâches à venir",
+    "pendingTasks": "Tâches en attente",
+    "inProgress": "En cours",
+    "completed": "Terminées",
+    "dueSoon": "À venir",
+    "recentTasks": "Tâches récentes",
+    "viewAll": "Voir tout",
+    "noRecentTasks": "Aucune tâche récente",
+    "noDueSoon": "Aucune tâche imminente"
+  }
+}

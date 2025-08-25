@@ -1,0 +1,303 @@
+/* ===== AMÉLIORATIONS POUR GRANDS ÉCRANS MOBILES ===== */
+/* 1. DÉTECTION DES APPAREILS TACTILES ET GRANDS ÉCRANS */
+@media (max-width: 1024px) and (hover: none) and (pointer: coarse) {
+  body, html {
+    overflow: auto !important;
+    height: auto !important;
+    min-height: 100vh;
+    min-height: -webkit-fill-available;
+  }
+
+  #root {
+    height: auto !important;
+    min-height: 100vh;
+    min-height: -webkit-fill-available;
+  }
+
+  * {
+    -webkit-overflow-scrolling: touch !important;
+  }
+}
+
+/* 2. MEDIA QUERIES SPÉCIFIQUES PAR TAILLE D'ÉCRAN */
+/* Smartphones portrait et paysage */
+@media screen and (max-width: 896px) {
+  .mobile-conversations-container,
+  .mobile-messages-container {
+    height: calc(100vh - 120px) !important;
+    height: calc(var(--vh, 1vh) * 100 - 120px) !important;
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+  }
+}
+
+/* Tablettes petites et grands smartphones */
+@media screen and (min-width: 897px) and (max-width: 1024px) and (orientation: portrait) {
+  .mobile-conversations-container,
+  .mobile-messages-container {
+    height: calc(100vh - 100px) !important;
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+  }
+
+  .hidden.md\:flex {
+    display: none !important;
+  }
+
+  .md\:hidden {
+    display: block !important;
+  }
+}
+
+/* Tablettes en mode paysage */
+@media screen and (min-width: 1025px) and (max-width: 1366px) and (orientation: landscape) and (hover: none) {
+  .hidden.md\:flex {
+    display: none !important;
+  }
+
+  .md\:hidden {
+    display: block !important;
+  }
+
+  .mobile-conversations-container,
+  .mobile-messages-container {
+    height: calc(100vh - 80px) !important;
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+  }
+}
+
+/* 3. AMÉLIORATIONS POUR LES COMPOSANTS SPÉCIFIQUES */
+/* Messages - Force l'affichage mobile sur appareils tactiles */
+@media (hover: none) and (pointer: coarse) {
+  .Messages .md\:flex {
+    display: none !important;
+  }
+
+  .Messages .md\:hidden {
+    display: flex !important;
+  }
+
+  .Messages nav.fixed.bottom-0 {
+    display: grid !important;
+  }
+}
+
+/* 4. INTERVENTIONS - Adaptation pour grands mobiles */
+@media screen and (max-width: 1024px) and (hover: none) {
+  .intervention-card {
+    margin-bottom: 1rem;
+  }
+
+  button {
+    min-height: 44px !important;
+    min-width: 44px !important;
+  }
+
+  input, textarea, select {
+    min-height: 48px !important;
+    font-size: 16px !important;
+  }
+}
+
+/* 5. DASHBOARD - Adaptation des cartes statistiques */
+@media screen and (max-width: 1024px) and (hover: none) {
+  .grid.grid-cols-1.sm\:grid-cols-2.lg\:grid-cols-4 {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+  .grid.grid-cols-1.md\:grid-cols-2.lg\:grid-cols-3 {
+    grid-template-columns: repeat(1, 1fr) !important;
+  }
+}
+
+/* 6. TECHNICIANS - Liste adaptée */
+@media screen and (max-width: 1024px) and (hover: none) {
+  .grid.grid-cols-1.md\:grid-cols-2.lg\:grid-cols-3 {
+    grid-template-columns: repeat(1, 1fr) !important;
+  }
+
+  .technicians-view-grid {
+    display: none !important;
+  }
+
+  .technicians-view-list {
+    display: block !important;
+  }
+}
+
+/* 7. CALENDRIER - Adaptations FullCalendar */
+@media screen and (max-width: 1024px) and (hover: none) {
+  .fc-toolbar {
+    flex-direction: column !important;
+    gap: 0.5rem !important;
+  }
+
+  .fc-toolbar-chunk {
+    display: flex !important;
+    justify-content: center !important;
+    flex-wrap: wrap !important;
+  }
+
+  .fc-button {
+    padding: 0.5rem 1rem !important;
+    font-size: 0.875rem !important;
+    min-height: 44px !important;
+  }
+
+  .fc-event {
+    font-size: 0.8rem !important;
+    min-height: 32px !important;
+  }
+
+  .fc-dayGridMonth-view {
+    display: block !important;
+  }
+
+  .fc-timeGridWeek-view {
+    display: none !important;
+  }
+}
+
+/* 8. MAIN LAYOUT - Navigation mobile */
+@media screen and (max-width: 1024px) and (hover: none) {
+  .sidebar {
+    position: fixed !important;
+    z-index: 50 !important;
+    transform: translateX(-100%) !important;
+  }
+
+  .sidebar.open {
+    transform: translateX(0) !important;
+  }
+
+  main {
+    margin-left: 0 !important;
+    padding-bottom: 80px !important;
+  }
+
+  .bottom-nav {
+    display: grid !important;
+    position: fixed !important;
+    bottom: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    z-index: 40 !important;
+  }
+}
+
+/* 9. DOCUMENTS - Grille adaptée */
+@media screen and (max-width: 1024px) and (hover: none) {
+  .documents-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 1rem !important;
+  }
+
+  .document-card {
+    min-height: 200px !important;
+  }
+}
+
+/* 10. DÉTECTION SPÉCIFIQUE DES APPAREILS */
+/* iPhone 14 Pro Max et similaires */
+@media screen and (max-width: 430px) {
+  .container {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+}
+
+/* Samsung Galaxy S23 Ultra et similaires */
+@media screen and (max-width: 412px) {
+  .text-3xl {
+    font-size: 1.875rem !important;
+  }
+
+  .text-2xl {
+    font-size: 1.5rem !important;
+  }
+}
+
+/* iPad Pro 12.9" et similaires - Force mobile malgré la grande taille */
+@media screen and (min-width: 1024px) and (max-width: 1366px) and (hover: none) and (pointer: coarse) {
+  .md\:flex.hidden {
+    display: none !important;
+  }
+
+  .md\:hidden {
+    display: flex !important;
+  }
+
+  .lg\:grid-cols-3 {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+  .lg\:grid-cols-4 {
+    grid-template-columns: repeat(3, 1fr) !important;
+  }
+}
+
+/* 11. UTILITAIRES POUR FORCER LE MODE MOBILE */
+.force-mobile .md\:flex {
+  display: none !important;
+}
+
+.force-mobile .md\:hidden {
+  display: block !important;
+}
+
+.force-mobile .lg\:grid-cols-3 {
+  grid-template-columns: repeat(1, 1fr) !important;
+}
+
+.force-mobile .lg\:grid-cols-4 {
+  grid-template-columns: repeat(2, 1fr) !important;
+}
+
+/* 12. AMÉLIORATIONS POUR LES INPUTS SUR MOBILE */
+@media screen and (max-width: 1024px) and (hover: none) {
+  input[type="text"],
+  input[type="email"],
+  input[type="password"],
+  input[type="tel"],
+  input[type="number"],
+  input[type="search"],
+  textarea,
+  select {
+    font-size: 16px !important;
+    transform: none !important;
+  }
+
+  button,
+  .btn,
+  a[role="button"] {
+    min-height: 44px !important;
+    min-width: 44px !important;
+    padding: 12px 16px !important;
+  }
+}
+
+/* 13. CORRECTIONS POUR LES MODALS SUR MOBILE */
+@media screen and (max-width: 1024px) and (hover: none) {
+  .modal,
+  .dialog,
+  [role="dialog"] {
+    margin: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    max-width: none !important;
+    max-height: none !important;
+    border-radius: 0 !important;
+  }
+
+  .modal-content {
+    height: 100% !important;
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+  }
+}
+
+/* 14. VARIABLE CSS POUR HAUTEUR DYNAMIQUE */
+:root {
+  --vh: 1vh;
+}

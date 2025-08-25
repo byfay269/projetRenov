@@ -1,0 +1,57 @@
+{
+  "common": {
+    "dashboard": "Dashboard",
+    "tasks": "Tasks",
+    "documents": "Documents",
+    "interventions": "Interventions",
+    "reports": "Reports",
+    "technicians": "Technicians",
+    "users": "Users",
+    "settings": "Settings",
+    "profile": "Profile",
+    "logout": "Logout",
+    "search": "Search",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "back": "Back"
+  },
+  "auth": {
+    "login": "Login",
+    "email": "Email",
+    "password": "Password",
+    "remember_me": "Remember me",
+    "forgot_password": "Forgot password?",
+    "sign_in": "Sign in",
+    "demo_accounts": "Demo accounts"
+  },
+  "settings": {
+    "appearance": "Appearance",
+    "dark_mode": "Dark mode",
+    "language": "Language",
+    "notifications": "Notifications",
+    "email_notifications": "Email notifications",
+    "push_notifications": "Push notifications",
+    "security": "Security",
+    "sessions": "Sessions",
+    "manage_sessions": "Manage sessions"
+  },
+  "dashboard": {
+    "welcome": "Welcome, {{name}}",
+    "overview": "Here's an overview of your {{context}} tasks and activities",
+    "totalTechnicians": "Total Technicians",
+    "totalTasks": "Total Tasks",
+    "totalDocuments": "Total Documents",
+    "tasksDueSoon": "Tasks Due Soon",
+    "pendingTasks": "Pending Tasks",
+    "inProgress": "In Progress",
+    "completed": "Completed",
+    "dueSoon": "Due Soon",
+    "recentTasks": "Recent Tasks",
+    "viewAll": "View All",
+    "noRecentTasks": "No recent tasks",
+    "noDueSoon": "No tasks due soon"
+  }
+}
